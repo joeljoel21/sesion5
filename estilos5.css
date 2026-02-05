@@ -1,0 +1,44 @@
+:root {
+    --color-principal: rgb(122, 235, 88);
+    --color-secundario: darkorange;
+    --colo-fondo: rgb(34, 71, 235);
+    --espaciado:20px;
+    --radio-borde: 50px;
+    --duracion-transicion:0.3s;
+}
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: var(--color-fondo);
+}
+header {
+    background-color: var(--color-principal);
+    color: rgb(0, 0, 0);
+    padding: var(--espaciado);
+    text-align: center;
+}
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: var(--espaciado);
+    margin: var(--espaciado);
+}
+.tarjetas {
+    background-color: rgb(39, 106, 206);
+    padding: var(--espaciado);
+    border-radius: var(--radio-borde);
+    width: 200px;
+    text-align: center;
+}
+button {
+    background-color: var(--color-secundario);
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 18px;
+    border-radius: var(--radio-borde);
+    cursor: pointer;
+    transition: background-color var(--duracion-transicion);
+}
+button:hover {
+    background-color: var(--color-principal);
+}
